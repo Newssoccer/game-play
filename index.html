@@ -1,0 +1,100 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GAME PLAY - Jogos Online</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #090912;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #11111e;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #29213e;
+}
+.logo { font-size: 27px; font-weight: bold; color: #a855f7; }
+nav a { color: white; text-decoration: none; margin-left: 22px; }
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(135deg,#211039,#101027,#080812);
+}
+.hero h1 { font-size: 48px; margin: 0 0 15px; }
+.hero span { color: #b76cff; }
+.hero p { color: #c4bfd0; }
+h2 { margin: 35px 8% 20px; }
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 22px;
+  padding: 0 8% 50px;
+}
+.game {
+  background: #171725;
+  border: 1px solid #30233e;
+  border-radius: 13px;
+  overflow: hidden;
+}
+.game img { width: 100%; height: 150px; object-fit: cover; }
+.game h3 { padding: 0 15px; }
+.game button {
+  margin: 0 15px 18px;
+  padding: 11px 20px;
+  background: #922cf0;
+  color: white;
+  border: 0;
+  border-radius: 7px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #999;
+  background: #11111e;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🎮 GAME PLAY</div>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#jogos">Jogos</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Bem-vindo ao <span>GAME PLAY</span></h1>
+  <p>Seu próximo jogo favorito está aqui!</p>
+</section>
+
+<h2 id="jogos">🔥 Jogos em destaque</h2>
+
+<section class="games">
+  <div class="game">
+    <img src="https://placehold.co/500x300/24133d/ffffff?text=Adventure" alt="Aventura">
+    <h3>Jogo de Aventura</h3>
+    <button onclick="alert('Em breve!')">Jogar agora</button>
+  </div>
+  <div class="game">
+    <img src="https://placehold.co/500x300/142d49/ffffff?text=Racing" alt="Corrida">
+    <h3>Jogo de Corrida</h3>
+    <button onclick="alert('Em breve!')">Jogar agora</button>
+  </div>
+  <div class="game">
+    <img src="https://placehold.co/500x300/42152d/ffffff?text=Horror" alt="Terror">
+    <h3>Jogo de Terror</h3>
+    <button onclick="alert('Em breve!')">Jogar agora</button>
+  </div>
+</section>
+
+<footer>
+  © 2026 GAME PLAY - Todos os direitos reservados.
+</footer>
+</body>
+</html>
